@@ -35,8 +35,8 @@ if you're in Taiwan.
 
 ## Download
 
-- **Latest version**: v1.16.0
-- **Release date**: 2026-08-30
+- **Latest version**: v1.17.3
+- **Release date**: 2026-10-07
 - **Download**: [Google Drive folder](https://drive.google.com/drive/folders/120WcPQLsSddBR_A4hDipw4USQGbMFHlf?usp=sharing) — DMG is Apple-Developer-ID-signed and notarised, so it opens with a double-click without the Gatekeeper warning. **Use the DMG, not a zip**: extracting a signed .app into an iCloud-synced folder (Documents, Desktop) lets the File Provider attach extra xattrs that break the signature and show "LociiGhost is damaged".
 
 ## New here?
